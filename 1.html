@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create By Obed Masih</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <div class="container">
+       <div class="navbar">
+        <img src="logo.png" class="logo">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+           <li><a href="#">SPECIFICATION</a></li>
+           <li><a href="#">PRODUCTS</a></li>
+           <li><a href="#">CONNECT</a></li> 
+        </ul>
+       </div>
+       <div class="content">
+          <div class="left-col">
+            <h1>THE <br>REAL<br> SOUND</h1>
+          </div>
+          <div class="right-col">
+            <p>Click Here To Listen </p>
+            <!-- Added id="icon" -->
+            <img src="play.png" id="icon" style="cursor: pointer;">
+          </div>
+       </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="mysong">
+        <source src="Ellie Goulding - Love Me Like You Do (Lyrics).mp3" type="audio/mp3">
+    </audio>
+
+    <script>
+        var mysong = document.getElementById("mysong");
+        var icon = document.getElementById("icon");
+
+        icon.onclick = function() {
+            if (mysong.paused) {
+                mysong.play();
+                icon.src = "pause.png"; // Corrected .src
+            } else {
+                mysong.pause();
+                icon.src = "play.png"; // Corrected .src
+            }
+        }
+    </script>
+</body>
+</html>
